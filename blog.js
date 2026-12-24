@@ -342,7 +342,7 @@ addEventListener('scroll',track,{passive:true,signal});track()
 }
 // 单文件版。所有页面均在当前文档里，用地址栏的 # 切换。
 for(const style of document.querySelectorAll('body > style'))document.head.append(style)
-const media={"/night.png":"/blog-assets/dfbc7c99441844d29c637161.webp","/starhorest.jpg":"/blog-assets/8df0f00ae09830f48938a4ad.jpg"}
+const media={"/night.png":"/blog-assets/dfbc7c99441844d29c637161.webp","/starhorest.jpg":"/blog-assets/3d87d27cadf5e253846ab87f.jpg"}
 const decode=s=>{try{return decodeURIComponent(s)}catch{return s}}
 const pages=new Map(Array.from(document.querySelectorAll('template[data-page]'),
   item=>[item.dataset.page,item]))
