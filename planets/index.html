@@ -7,7 +7,7 @@
 <title>STARGAZE FIELD</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0iI2U0ZjVmZiI+CjxwYXRoIGQ9Ik0zMiAyQzM0IDI2IDM2IDI4IDU1IDMyQzM2IDM1IDM0IDM4IDMyIDYyQzI5IDM4IDI4IDM2IDkgMzJDMjggMjggMjkgMjYgMzIgMiIvPgo8ZWxsaXBzZSBjeD0iMzIiIGN5PSIzMiIgcng9IjMzIiByeT0iMTAiIHRyYW5zZm9ybT0icm90YXRlKC0zNCAzMiAzMikiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2FiZGFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxjaXJjbGUgY3g9IjUyIiBjeT0iMTAiIHI9IjMiLz48L3N2Zz4NCg==">
 <style>body{background:#060d1b;color:#eff6ff}</style>
-<link rel="stylesheet" href="/blog.css">
+<link rel="stylesheet" href="/blog.css?v=49338ced08db">
 </head>
 <body>
 <noscript>请在浏览器中启用 JavaScript 以显示本地博客。</noscript>
@@ -17,9 +17,9 @@
  <div class="sky" aria-hidden="true"><canvas id="glow" width="960" height="540"></canvas><canvas id="stars"></canvas></div>
 <header id="topbar"> <a class="brand" href="/" aria-label="STARGAZE FIELD 首页">STARGAZE FIELD</a>
 <nav id="nav"><a href="/" aria-current="page">首页</a><a href="/planets/">行星</a><a href="/comets/">彗星</a><a href="/fragments/">碎星</a><a href="/friends/">友链</a><a href="/about/">关于</a></nav>
-<div class="tools"> <button id="open" aria-label="搜索" title="搜索文章、书籍与随想"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="21" height="21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-search">  <path d="m21 21-4.34-4.34"></path> <circle cx="11" cy="11" r="8"></circle>  </svg></button> <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="展开导航"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="23" height="23" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-menu">  <path d="M4 5h16"></path> <path d="M4 12h16"></path> <path d="M4 19h16"></path>  </svg></button> </div> </header> <main></main>
+<div class="tools"> <button id="open" aria-label="搜索" aria-haspopup="dialog"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="21" height="21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-search">  <path d="m21 21-4.34-4.34"></path> <circle cx="11" cy="11" r="8"></circle>  </svg></button> <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="展开导航"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="23" height="23" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-menu">  <path d="M4 5h16"></path> <path d="M4 12h16"></path> <path d="M4 19h16"></path>  </svg></button> </div> </header> <main></main>
 <footer hidden></footer><button id="up" hidden title="返回顶部" aria-label="返回顶部"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="19" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-arrow-up">  <path d="m5 12 7-7 7 7"></path> <path d="M12 19V5"></path>  </svg></button> <dialog id="search" aria-label="站内搜索">
-<div class="query"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="22" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-search">  <path d="m21 21-4.34-4.34"></path> <circle cx="11" cy="11" r="8"></circle>  </svg><input type="search" aria-label="搜索内容" placeholder="搜索文章、书籍、碎星…" autofocus><button data-close aria-label="关闭搜索"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="21" height="21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-x">  <path d="M18 6 6 18"></path> <path d="m6 6 12 12"></path>  </svg></button></div>
+<div class="query"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="22" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-search">  <path d="m21 21-4.34-4.34"></path> <circle cx="11" cy="11" r="8"></circle>  </svg><input type="search" aria-label="搜索内容" placeholder="Search everything" autocomplete="off" autofocus><button data-close aria-label="关闭搜索"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="21" height="21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-x">  <path d="M18 6 6 18"></path> <path d="m6 6 12 12"></path>  </svg></button></div>
 <div id="hits"></div> </dialog> <dialog id="photo" aria-label="查看图片">
 <div class="photo-controls"><button id="actual" aria-pressed="false">原始大小</button><button id="dismiss" autofocus aria-label="关闭图片"><svg xmlns="http://www.w3.org/2000/svg" stroke-width="2" width="19" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" viewBox="0 0 24 24" class="lucide lucide-x">  <path d="M18 6 6 18"></path> <path d="m6 6 12 12"></path>  </svg></button></div>
 <div class="photo-view" tabindex="0"><img alt="放大预览"></div> </dialog> 
@@ -89,18 +89,18 @@
 </section> 
 </template>
 
-<!-- 页面 · 友链 · STARGAZE FIELD -->
+<!-- 页面 · 友情链接 · STARGAZE FIELD -->
 <template data-page="/friends/">
- <section class="wrap simple">
-<h1>友链</h1>
-<p class="empty">还没有添加友链。</p>
+ <section class="wrap simple friend-page">
+<h1>友情链接</h1>
+<p class="empty">还没有添加友情链接。</p>
 </section>
 </template>
 
-<!-- 页面 · 关于 · STARGAZE FIELD -->
+<!-- 页面 · 关于我 · STARGAZE FIELD -->
 <template data-page="/about/">
  <section class="wrap simple"> <img class="mini" data-file="/starhorest.jpg" alt="头像">
-<h1>关于 伤_星</h1>
+<h1>关于我</h1>
 <div class="prose">
 <p class="empty">暂无介绍。</p></div>
 </section> 
@@ -162,6 +162,6 @@
 </template>
 <!-- 以下为样式、字体与图片。图片只保存一份，均内嵌于本文件。 -->
 
-<script src="/blog.js"></script>
+<script src="/blog.js?v=49338ced08db"></script>
 </body>
 </html>
